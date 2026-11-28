@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>初音未来 · HATSUNE MIKU｜永远十六岁的电子歌姬</title>
+  <meta name="description" content="初音未来——2007 年诞生的电子歌姬。档案、声音、歌单、时间线与舞台，一次认识这位永远 16 岁的虚拟歌手。" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="初音未来 · HATSUNE MIKU" />
+  <meta property="og:description" content="2007 年 8 月 31 日，一位永远 16 岁的电子歌姬降生。她的舞台在整个互联网。" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="theme-color" content="#050c11" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%23050c11'/%3E%3Ctext x='50' y='70' font-family='Arial' font-size='46' font-weight='bold' text-anchor='middle' fill='%2339c5bb'%3E39%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#profile">跳到主要内容</a>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+  <div class="backdrop" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      <a class="brand" href="#top" aria-label="回到首页">
+        <span class="brand-mark" aria-hidden="true">39</span>
+        <span class="brand-text">MIKU<span>01</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="主导航">
+        <a href="#profile">档案</a>
+        <a href="#voice">声音</a>
+        <a href="#songs">歌单</a>
+        <a href="#timeline">时间线</a>
+        <a href="#live">舞台</a>
+        <a href="#faq">问答</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="kicker reveal">CRYPTON FUTURE MEDIA <span>/</span> CV01</p>
+          <h1 class="reveal" style="--d:.06s">初音<span class="grad">未来</span></h1>
+          <p class="hero-en reveal" style="--d:.12s">HATSUNE MIKU</p>
+          <p class="hero-desc reveal" style="--d:.18s">
+            2007 年 8 月 31 日，一位没有实体、永远 16 岁的电子歌姬降生。
+            她的舞台不在某座场馆，而在整个互联网。
+          </p>
+          <div class="hero-actions reveal" style="--d:.24s">
+            <a class="btn btn--primary" href="#profile">认识她 <span aria-hidden="true">→</span></a>
+            <a class="btn btn--ghost" href="#songs">听听她的歌</a>
+          </div>
+          <dl class="hero-stats reveal" style="--d:.3s">
+            <div><dt>出道</dt><dd>2007</dd></div>
+            <div><dt>年龄</dt><dd>16</dd></div>
+            <div><dt>身高</dt><dd>158<small>cm</small></dd></div>
+            <div><dt>曲目</dt><dd>∞</dd></div>
+          </dl>
+        </div>
+
+        <div class="hero-art reveal" style="--d:.18s" aria-hidden="true">
+          <div class="glow"></div>
+          <div class="ring ring--1"></div>
+          <div class="ring ring--2"></div>
+          <div class="ring ring--3"></div>
+          <span class="orbit orbit--a"></span>
+          <span class="orbit orbit--b"></span>
+          <div class="disc">
+            <span>39</span>
+            <em>MIKU</em>
+          </div>
+          <span class="chip chip--1">CV01</span>
+          <span class="chip chip--2">2007.08.31</span>
+          <span class="chip chip--3">VOCALOID</span>
+          <div class="eq" id="eq"></div>
+        </div>
+      </div>
+
+      <a class="scroll-hint" href="#profile" aria-label="向下滚动">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- ============ TICKER ============ -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <div class="ticker-group">
+          <span>HATSUNE MIKU</span><i>✦</i><span>CV01</span><i>✦</i><span class="hot">39</span><i>✦</i>
+          <span>VOCALOID</span><i>✦</i><span>2007.08.31</span><i>✦</i><span class="hot">初音未来</span><i>✦</i>
+          <span>MAGICAL MIRAI</span><i>✦</i><span>#39C5BB</span><i>✦</i>
+        </div>
+        <div class="ticker-group">
+          <span>HATSUNE MIKU</span><i>✦</i><span>CV01</span><i>✦</i><span class="hot">39</span><i>✦</i>
+          <span>VOCALOID</span><i>✦</i><span>2007.08.31</span><i>✦</i><span class="hot">初音未来</span><i>✦</i>
+          <span>MAGICAL MIRAI</span><i>✦</i><span>#39C5BB</span><i>✦</i>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ PROFILE ============ -->
+    <section class="section" id="profile">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="kicker">01 / PROFILE</p>
+          <h2>她是谁</h2>
+          <p class="sec-sub">苍绿色的双马尾，像一面信号旗。</p>
+        </header>
+
+        <div class="profile">
+          <div class="profile-text reveal">
+            <p>
+              初音未来不是某位作者笔下的角色。2007 年，Crypton Future Media 发售了一款名为
+              「初音ミク」的歌声合成软件：声音采样自声优藤田咲，形象由插画师 KEI 绘制。
+              名字里，「初音」是最初的声音，「未来」是还没写下的歌。
+            </p>
+            <p>
+              软件只是工具。真正把她推上舞台的，是无数往里面写歌的人——他们被称为「P」。
+              她没有官方剧情，也没有固定性格；她唱失恋，也唱葱；她可以是公主殿下，
+              也可以在电池耗尽前说最后一声再见。
+            </p>
+            <p>这份「空白」，恰好是最好的容器。</p>
+            <blockquote>「世界第一的公主殿下」——那是她，也是每一个愿意相信的人。</blockquote>
+          </div>
+
+          <div class="specs reveal" style="--d:.1s">
+            <div class="spec"><span>姓名</span><strong>初音 未来 / Hatsune Miku</strong></div>
+            <div class="spec"><span>生日</span><strong>2007.08.31</strong></div>
+            <div class="spec"><span>年龄</span><strong>16 岁（永远）</strong></div>
+            <div class="spec"><span>身高</span><strong>158 cm</strong></div>
+            <div class="spec"><span>体重</span><strong>42 kg</strong></div>
+            <div class="spec"><span>声源</span><strong>藤田咲</strong></div>
+            <div class="spec"><span>角色设计</span><strong>KEI</strong></div>
+            <div class="spec"><span>编号</span><strong>CV01</strong></div>
+            <div class="spec"><span>开发・发行</span><strong>Crypton Future Media</strong></div>
+            <div class="spec"><span>代表色</span><strong>#39C5BB</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ VOICE ============ -->
+    <section class="section" id="voice">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="kicker">02 / VOICE</p>
+          <h2>声音</h2>
+          <p class="sec-sub">她的声音不是录出来的，是被「调」出来的。</p>
+        </header>
+
+        <div class="voice">
+          <div class="voice-copy reveal">
+            <p class="lead">同一位初音未来，在一万个 P 手里，就有一万种音色。</p>
+            <p>
+              VOCALOID 会把录制的日语音节切成一个个采样，再根据你画的音符、歌词与参数，
+              拼接成完整的歌声。有人让她唱得干净透明，有人让她在高速电子乐里几乎断气，
+              也有人把她调成耳语。
+            </p>
+            <p>所以她从来不是「一个声音」，而是一整套可能性。</p>
+          </div>
+
+          <div class="versions reveal" style="--d:.1s">
+            <div class="ver">
+              <span class="ver-year">2007</span>
+              <div><b>VOCALOID2</b><i>最初的声库。清脆、直接，带着一点机械的可爱。</i></div>
+            </div>
+            <div class="ver">
+              <span class="ver-year">2013</span>
+              <div><b>VOCALOID3</b><i>更丰富的音色与表现力，开始接近「会唱歌的人」。</i></div>
+            </div>
+            <div class="ver">
+              <span class="ver-year">2016</span>
+              <div><b>VOCALOID4 / V4X</b><i>加入 E.V.E.C. 等控制，呼吸与情绪可以更细。</i></div>
+            </div>
+            <div class="ver">
+              <span class="ver-year">2020</span>
+              <div><b>初音ミク NT</b><i>与产业技术综合研究所合作研发，追求更自然的人声质感。</i></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="wave reveal" id="wave" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- ============ SONGS ============ -->
+    <section class="section" id="songs">
+      <div class="wrap">
+        <div class="sec-head sec-head--row reveal">
+          <div>
+            <p class="kicker">03 / SONGS</p>
+            <h2>歌单</h2>
+            <p class="sec-sub">她的曲库没有尽头，这里只是最常被提起的几首。</p>
+          </div>
+          <div class="filters" id="filters" role="group" aria-label="按类型筛选歌曲">
+            <button class="filter is-active" type="button" data-filter="all" aria-pressed="true">全部</button>
+            <button class="filter" type="button" data-filter="传说曲" aria-pressed="false">传说曲</button>
+            <button class="filter" type="button" data-filter="经典" aria-pressed="false">经典</button>
+            <button class="filter" type="button" data-filter="合作" aria-pressed="false">合作</button>
+          </div>
+        </div>
+
+        <div class="songs" id="songsGrid">
+          <article class="song reveal" data-cat="经典" style="--d:.02s">
+            <div class="song-head"><span class="song-year">2007</span><span class="tag tag--classic">经典</span></div>
+            <h3>甩葱歌<span>Ievan Polkka</span></h3>
+            <p class="song-by">Otomania</p>
+            <p class="song-desc">一段循环动画，让双马尾和葱一起成为互联网的共同记忆。</p>
+          </article>
+
+          <article class="song reveal" data-cat="传说曲" style="--d:.06s">
+            <div class="song-head"><span class="song-year">2007</span><span class="tag tag--legend">传说曲</span></div>
+            <h3>メルト<span>Melt</span></h3>
+            <p class="song-by">ryo (supercell)</p>
+            <p class="song-desc">让无数人第一次为虚拟歌手心动的歌。「好き」这句话说不出口，却唱进了所有人心里。</p>
+          </article>
+
+          <article class="song reveal" data-cat="传说曲" style="--d:.1s">
+            <div class="song-head"><span class="song-year">2008</span><span class="tag tag--legend">传说曲</span></div>
+            <h3>ワールドイズマイン<span>World is Mine</span></h3>
+            <p class="song-by">ryo (supercell)</p>
+            <p class="song-desc">「世界第一的公主殿下」——傲娇与可爱的最佳注解。</p>
+          </article>
+
+          <article class="song reveal" data-cat="传说曲" style="--d:.02s">
+            <div class="song-head"><span class="song-year">2008</span><span class="tag tag--legend">传说曲</span></div>
+            <h3>初音ミクの消失<span>The Disappearance</span></h3>
+            <p class="song-by">cosMo@暴走P</p>
+            <p class="song-desc">BPM 245，歌词密到几乎无法换气。唱的是她「消失」的那一天。</p>
+          </article>
+
+          <article class="song reveal" data-cat="传说曲" style="--d:.06s">
+            <div class="song-head"><span class="song-year">2012</span><span class="tag tag--legend">传说曲</span></div>
+            <h3>千本桜<span>Senbonzakura</span></h3>
+            <p class="song-by">黒うさP</p>
+            <p class="song-desc">和风与电子交织，千本樱开满整个屏幕。</p>
+          </article>
+
+          <article class="song reveal" data-cat="合作" style="--d:.1s">
+            <div class="song-head"><span class="song-year">2012</span><span class="tag tag--collab">合作</span></div>
+            <h3>Tell Your World<span>Tell Your World</span></h3>
+            <p class="song-by">kz (livetune)</p>
+            <p class="song-desc">为 Chrome 广告而作，把她的声音第一次大量带进主流视野。</p>
+          </article>
+
+          <article class="song reveal" data-cat="经典" style="--d:.02s">
+            <div class="song-head"><span class="song-year">2012</span><span class="tag tag--classic">经典</span></div>
+            <h3>ODDS&amp;ENDS<span>ODDS &amp; ENDS</span></h3>
+            <p class="song-by">ryo (supercell)</p>
+            <p class="song-desc">写给 project DIVA，也写给所有陪她走到这里的人。</p>
+          </article>
+
+          <article class="song reveal" data-cat="传说曲" style="--d:.06s">
+            <div class="song-head"><span class="song-year">2017</span><span class="tag tag--legend">传说曲</span></div>
+            <h3>砂の惑星<span>Sand Planet</span></h3>
+            <p class="song-by">ハチ</p>
+            <p class="song-desc">十周年纪念曲。「欢迎来到，砂之星球。」</p>
+          </article>
+
+          <article class="song reveal" data-cat="传说曲" style="--d:.1s">
+            <div class="song-head"><span class="song-year">2018</span><span class="tag tag--legend">传说曲</span></div>
+            <h3>メルティランドナイトメア<span>Meltland Nightmare</span></h3>
+            <p class="song-by">はるまきごはん</p>
+            <p class="song-desc">在梦境与现实的边界，一场甜到发苦的午夜巡游。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TIMELINE ============ -->
+    <section class="section" id="timeline">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="kicker">04 / TIMELINE</p>
+          <h2>时间线</h2>
+          <p class="sec-sub">从一行采样，到一整个时代。</p>
+        </header>
+
+        <div class="timeline">
+          <article class="tl-item reveal">
+            <p class="tl-date">2007.08.31</p>
+            <h3>CV01 诞生</h3>
+            <p>VOCALOID2 声库「初音ミク」发售。首批库存很快售罄，互联网开始躁动。</p>
+          </article>
+          <article class="tl-item reveal" style="--d:.05s">
+            <p class="tl-date">2007.09</p>
+            <h3>葱，成为符号</h3>
+            <p>一段《Ievan Polkka》循环动画爆红，双马尾少女甩着葱走进所有人的时间线。</p>
+          </article>
+          <article class="tl-item reveal" style="--d:.05s">
+            <p class="tl-date">2008.12</p>
+            <h3>从网络走向殿堂</h3>
+            <p>获得第 12 回文化厅媒体艺术祭优秀奖；同人创作、翻唱与 PV 全面开花。</p>
+          </article>
+          <article class="tl-item reveal" style="--d:.05s">
+            <p class="tl-date">2010.03.09</p>
+            <h3>第一次个人演唱会</h3>
+            <p>「ミクの日感謝祭 39's Giving Day」。3 与 9 读作 mi、ku，这一天属于她。</p>
+          </article>
+          <article class="tl-item reveal" style="--d:.05s">
+            <p class="tl-date">2013</p>
+            <h3>マジカルミライ 开幕</h3>
+            <p>演唱会与创作展合二为一，此后成为每年夏天的固定约定。</p>
+          </article>
+          <article class="tl-item reveal" style="--d:.05s">
+            <p class="tl-date">2014</p>
+            <h3>走向世界</h3>
+            <p>MIKU EXPO 在洛杉矶与纽约开唱，她开始用同样的声音路过不同语言的城市。</p>
+          </article>
+          <article class="tl-item reveal" style="--d:.05s">
+            <p class="tl-date">2016</p>
+            <h3>声音再进化</h3>
+            <p>VOCALOID4 声库「V4X」发售，气息、颤音与情感表现更进一步。</p>
+          </article>
+          <article class="tl-item reveal" style="--d:.05s">
+            <p class="tl-date">2020.11.27</p>
+            <h3>NT 与新舞台</h3>
+            <p>新引擎「初音ミク NT」发售；同一年，演唱会被搬到线上。</p>
+          </article>
+          <article class="tl-item reveal" style="--d:.05s">
+            <p class="tl-date">现在</p>
+            <h3>仍在被写歌</h3>
+            <p>每一天都有新的 P 打开软件，把一段旋律交给她。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LIVE ============ -->
+    <section class="section" id="live">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="kicker">05 / LIVE</p>
+          <h2>舞台</h2>
+          <p class="sec-sub">她的身体是光，她的门票是相信。</p>
+        </header>
+
+        <div class="live-grid">
+          <article class="live-card reveal" style="--accent:#39c5bb; --accent-soft:rgba(57,197,187,.22)">
+            <div class="stage" aria-hidden="true">
+              <span class="stage-num">39</span>
+              <span class="stage-label">MAGICAL MIRAI</span>
+            </div>
+            <div class="live-body">
+              <p class="live-year">2013 — 至今</p>
+              <h3>マジカルミライ</h3>
+              <p>每年夏天的创作祭典。演唱会是核心，插画展、企划展与周边把「创作」变成可以走进去的空间。</p>
+            </div>
+          </article>
+
+          <article class="live-card reveal" style="--accent:#ff9ad5; --accent-soft:rgba(255,154,213,.18); --d:.06s">
+            <div class="stage" aria-hidden="true">
+              <span class="stage-num">39</span>
+              <span class="stage-label">39'S GIVING DAY</span>
+            </div>
+            <div class="live-body">
+              <p class="live-year">2010 —</p>
+              <h3>ミクの日感謝祭</h3>
+              <p>3 月 9 日，39 的谐音让这一天成为「感谢祭」。投影里的她，第一次独自站上真正的舞台。</p>
+            </div>
+          </article>
+
+          <article class="live-card reveal" style="--accent:#7ce0ff; --accent-soft:rgba(124,224,255,.16)">
+            <div class="stage" aria-hidden="true">
+              <span class="stage-num">39</span>
+              <span class="stage-label">MIKU WITH YOU</span>
+            </div>
+            <div class="live-body">
+              <p class="live-year">2017 —</p>
+              <h3>未来有你 · 初音未来</h3>
+              <p>中国巡演。上海、北京、广州……她学着用中文向台下打招呼，也把舞台交给本地的创作者。</p>
+            </div>
+          </article>
+
+          <article class="live-card reveal" style="--accent:#b79bff; --accent-soft:rgba(183,155,255,.18); --d:.06s">
+            <div class="stage" aria-hidden="true">
+              <span class="stage-num">39</span>
+              <span class="stage-label">MIKU EXPO</span>
+            </div>
+            <div class="live-body">
+              <p class="live-year">2014 —</p>
+              <h3>MIKU EXPO</h3>
+              <p>从洛杉矶、纽约出发的海外巡演计划，后来走过欧洲、亚洲与南美。语言不通的地方，旋律照常工作。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section" id="faq">
+      <div class="wrap wrap--narrow">
+        <header class="sec-head reveal">
+          <p class="kicker">06 / FAQ</p>
+          <h2>几个常被问起的问题</h2>
+        </header>
+
+        <div class="faq-list reveal">
+          <details class="faq">
+            <summary>初音未来是真人吗？<span class="plus" aria-hidden="true"></span></summary>
+            <p>不是。她是歌声合成软件的角色形象，声音来自声优藤田咲的录音采样，再经过引擎与调校变成歌声。她不会说话，只会唱。</p>
+          </details>
+
+          <details class="faq">
+            <summary>为什么她总拿着一根葱？<span class="plus" aria-hidden="true"></span></summary>
+            <p>2007 年，一段用芬兰民谣《Ievan Polkka》配「甩葱」动作的循环动画爆红，葱从此成了她的非官方装备。官方设定里当然没有它。</p>
+          </details>
+
+          <details class="faq">
+            <summary>39 是什么意思？<span class="plus" aria-hidden="true"></span></summary>
+            <p>日语里 3 可以读作「mi」、9 读作「ku」，39 就是「ミク」；同时 3Q 又谐音 thank you。于是 3 月 9 日成了「ミクの日」。</p>
+          </details>
+
+          <details class="faq">
+            <summary>为什么是 16 岁、158cm？<span class="plus" aria-hidden="true"></span></summary>
+            <p>这是官方早期的角色设定，取一个容易亲近、也方便创作者自由发挥的少女形象。设定写着她永远 16 岁——所以她会一直唱下去。</p>
+          </details>
+
+          <details class="faq">
+            <summary>我可以用她的形象做东西吗？<span class="plus" aria-hidden="true"></span></summary>
+            <p>Crypton 通过 Piapro 角色许可（PCL）允许非商业的同人创作；商业用途需要另行取得授权。动手前建议先确认官方最新条款。</p>
+          </details>
+
+          <details class="faq">
+            <summary>VOCALOID 和 NT 有什么区别？<span class="plus" aria-hidden="true"></span></summary>
+            <p>VOCALOID 是 Yamaha 的歌声合成技术，初音未来的历代声库都基于它；NT 则是 Crypton 与产业技术综合研究所合作研发的新引擎，2020 年随「初音ミク NT」推出，追求更自然细腻的表现。</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p class="foot-brand" aria-hidden="true">HATSUNE MIKU</p>
+      <p class="foot-note">这是一个非官方的粉丝向介绍页面，与 Crypton Future Media 无关。</p>
+      <p class="foot-note">初音ミク / HATSUNE MIKU © Crypton Future Media, INC. 曲目版权归各自创作者所有。</p>
+      <p class="foot-meta">
+        <span>39 · CV01 · 2007.08.31</span>
+        <span>Made with ♪ by 大肥鱼 · <span id="year">2026</span></span>
+      </p>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" type="button" aria-label="回到顶部">
+    <span aria-hidden="true">↑</span>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
